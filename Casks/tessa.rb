@@ -17,10 +17,6 @@ cask "tessa" do
 
   app "TESSA.app"
 
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/TESSA.app"]
-  end
-
   zap trash: [
     "~/Library/Application Support/TESSA",
     "~/Library/Preferences/app.tessa.TESSA.plist",

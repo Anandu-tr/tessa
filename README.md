@@ -54,6 +54,8 @@ brew trust anandu-tr/tessa
 brew install --cask anandu-tr/tessa/tessa
 ```
 
+On the first launch macOS blocks the app once: choose **Open Anyway** in System Settings → Privacy & Security, or run `xattr -dr com.apple.quarantine /Applications/TESSA.app`.
+
 Update with `brew upgrade --cask tessa`; remove with `brew uninstall --cask tessa` (add `--zap` to also delete its settings).
 
 ### Manual
