@@ -1,0 +1,16 @@
+TESSA — Free Software License (binary distribution)
+
+Copyright (c) 2026 Anandu. All rights reserved.
+
+You may download, install and use TESSA free of charge, for personal or work use, on any number of Macs.
+
+You may not sell TESSA, redistribute modified copies of it, or present it as your own. Please link to the
+official releases page (https://github.com/Anandu-tr/tessa/releases) instead of hosting copies elsewhere.
+
+TESSA includes third-party components under their own licenses: Lottie (Apache License 2.0), the Onest and
+JetBrains Mono fonts (SIL Open Font License 1.1) and Pixel Adventure characters by Pixel Frog (CC0). Their license
+texts are inside the app (TESSA.app/Contents/Resources/Licenses).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

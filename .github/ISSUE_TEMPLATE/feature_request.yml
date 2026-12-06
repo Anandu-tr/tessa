@@ -1,0 +1,11 @@
+name: Feature request
+description: An idea for a widget, alert or animation
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: What it should do and why it would help you.
+    validations:
+      required: true
