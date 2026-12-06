@@ -46,6 +46,18 @@ Everything runs on your Mac. No account, no analytics, no tracking.
 
 **Requirements:** macOS 15 Sequoia or later.
 
+### Homebrew
+
+```sh
+brew tap anandu-tr/tessa https://github.com/Anandu-tr/tessa
+brew trust anandu-tr/tessa
+brew install --cask anandu-tr/tessa/tessa
+```
+
+Update with `brew upgrade --cask tessa`; remove with `brew uninstall --cask tessa` (add `--zap` to also delete its settings).
+
+### Manual
+
 1. Download `TESSA-<version>.zip` from the [latest release](https://github.com/Anandu-tr/tessa/releases/latest).
 2. Unzip it and move **TESSA.app** to **Applications**.
 3. Before the first launch, run `xattr -dr com.apple.quarantine /Applications/TESSA.app`
