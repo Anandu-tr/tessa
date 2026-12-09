@@ -1,6 +1,6 @@
 cask "tessa" do
-  version "1.0.0"
-  sha256 "39b44ea2fd50a823f768341172c6e6893ed87870655e99f430cfcababe00165c"
+  version "1.0.1"
+  sha256 "2bc4869238dc09445d76388dd64f054a6e33263d5e77be22759af214018d901e"
 
   url "https://github.com/Anandu-tr/tessa/releases/download/v#{version}/TESSA-#{version}.zip"
   name "TESSA"
