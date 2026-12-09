@@ -56,7 +56,7 @@ brew install --cask anandu-tr/tessa/tessa
 
 On the first launch macOS blocks the app once: choose **Open Anyway** in System Settings → Privacy & Security, or run `xattr -dr com.apple.quarantine /Applications/TESSA.app`.
 
-Update with `brew upgrade --cask tessa`; remove with `brew uninstall --cask tessa` (add `--zap` to also delete its settings).
+Update from inside TESSA (see below), or with `brew upgrade --cask --greedy tessa`; remove with `brew uninstall --cask tessa` (add `--zap` to also delete its settings).
 
 ### Manual
 
@@ -129,8 +129,9 @@ them is on screen.
 <details>
 <summary><b>How do I update?</b></summary>
 
-**Settings → Check now** looks at this repository's releases and opens the release page. TESSA never installs
-anything by itself.
+**Settings → Backup & about → Check now** looks at this repository's releases. From 1.0.1, **Install** downloads
+the new version, checks its signature, replaces the app and reopens it; your settings stay. Nothing is installed
+without your click. Version 1.0.0 opens the release page instead.
 </details>
 
 <details>
